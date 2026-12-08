@@ -41,5 +41,8 @@ The Python program and web application were tested using five test cases to comp
 | 4 | 100, 0, 50 |Overall fail |Overall fail |Yes |
 | 5 | 101, 70, 80 |Invalid marks |Invalid marks |Yes |
 
+# Reflection
+The Python code’s grading system, calculations, if/else statements, and pass/fail conditions were recognizable in the app. Both programs produced the same results across all five test cases. AI helped create a more visually appealing interface with organized results and clear pass/fail indicators. Students would benefit from using this app to check their grades. Before releasing it, I would improve its design, make the instructions clearer, and ensure it is easy for everyone to use.
+
 ## Author
 Mamie-Dolly
