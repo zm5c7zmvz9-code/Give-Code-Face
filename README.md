@@ -43,11 +43,6 @@ https://claude.ai/artifact/PFk2Srh1aNtiNZ1rDvrLeb
 ## Passing Requirement
 Students must score at least 50 in all three courses to receive an overall pass.
 
-## Technologies Used
-- Python
-- HTML
-- CSS
-- JavaScript
 
 ## Testing
 The Python program and web application were tested using five test cases to compare their outputs.
