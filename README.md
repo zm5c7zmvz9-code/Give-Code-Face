@@ -3,6 +3,24 @@
 ## Project Description
 Give-Code-Face is a student grade checker that calculates letter grades, pass/fail results, and average marks for three courses.
 
+## Author
+Mamie-Dolly Sillah
+Cohort A
+Grade Checker
+
+# How to run main.py
+## How to Run
+
+The program can be run using Google Colab without installing Python locally. (This is what i did)
+
+1. Open Google Colab.
+2. Tap on “new notebook”
+3. Upload or open the main.py file in a notebook.
+4. Run the code.
+5. Enter your marks for the three courses when prompted.
+6. The program will display each course's letter grade, pass/fail status, overall result and average mark.
+
+Note: Make sure all three marks are between 0 and 100, or else an error will be displayed.
 ## Features
 - Accepts marks for three courses.
 - Checks whether marks are between 0 and 100.
@@ -44,5 +62,4 @@ The Python program and web application were tested using five test cases to comp
 # Reflection
 The Python code’s grading system, calculations, if/else statements, and pass/fail conditions were recognizable in the app. Both programs produced the same results across all five test cases. AI helped create a more visually appealing interface with organized results and clear pass/fail indicators. Students would benefit from using this app to check their grades. Before releasing it, I would improve its design, make the instructions clearer, and ensure it is easy for everyone to use.
 
-## Author
-Mamie-Dolly
+
