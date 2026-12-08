@@ -35,11 +35,11 @@ The Python program and web application were tested using five test cases to comp
 
 | Test | Input (Course 1, 2, 3) | Python Output | App Output | Match |
 |---|---|---|---|---|
-| 1 | 85, 75, 65 | | | |
-| 2 | 50, 50, 50 | | | |
-| 3 | 49, 80, 80 | | | |
-| 4 | 100, 0, 50 | | | |
-| 5 | 101, 70, 80 | | | |
+| 1 | 85, 75, 65 |Overall pass |Overall pass |Yes |
+| 2 | 50, 50, 50 |Overall pass |Overall pass |Yes |
+| 3 | 49, 80, 80 |Overall fail |Overall fail |Yes |
+| 4 | 100, 0, 50 |Overall fail |Overall fail |Yes |
+| 5 | 101, 70, 80 |Invalid marks |Invalid marks |Yes |
 
 ## Author
 Mamie-Dolly
