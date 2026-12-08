@@ -32,6 +32,17 @@ Students must score at least 50 in all three courses to receive an overall pass.
 
 ## Testing
 The Python program and web application were tested using five test cases to compare their outputs.
+## Testing
+
+The Python program and web application were tested using five test cases.
+
+| Test | Input (Course 1, 2, 3) | Python Output | App Output | Match |
+|---|---|---|---|---|
+| 1 | 85, 75, 65 | | | |
+| 2 | 50, 50, 50 | | | |
+| 3 | 49, 80, 80 | | | |
+| 4 | 100, 0, 50 | | | |
+| 5 | 101, 70, 80 | | | |
 
 ## Author
 Mamie-Dolly
