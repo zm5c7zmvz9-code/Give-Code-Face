@@ -9,7 +9,6 @@ Cohort A
 Grade Checker
 
 # How to run main.py
-## How to Run
 
 The program can be run using Google Colab without installing Python locally. (This is what i did)
 
@@ -21,6 +20,8 @@ The program can be run using Google Colab without installing Python locally. (Th
 6. The program will display each course's letter grade, pass/fail status, overall result and average mark.
 
 Note: Make sure all three marks are between 0 and 100, or else an error will be displayed.
+## Link to live app
+https://claude.ai/artifact/PFk2Srh1aNtiNZ1rDvrLeb
 ## Features
 - Accepts marks for three courses.
 - Checks whether marks are between 0 and 100.
